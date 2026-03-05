@@ -1,0 +1,71 @@
+#####
+print
+####   C++ compile - ZIT-ls
+::
+#####
+####
+#
+#####
+#####
+####. ..[36]
+#  suselinux Se terminal ,, cpile -ls .. ###
+#
+#### Z.ITT ####
+####  {zit1}   c.pile language   ###   ..
+#  suselinux Se terminal - lossless workflow #
+#      ## Tabellenkalkulilation/Automatisation  ##
+##.   .  . . #  ## . .    #
+#
+## Dependencies ##
+###  -  OsX
+###   -  Texteditor
+#####
+##
+#.
+#.
+##  prerequisietes ## . .
+###  -  open texteditor, type start, 2xbreak, (script.txt), script
+##
+#. .
+####  script   #######
+## Ip Routing ## . .    .
+#
+on: ipconfig -U -(localhost)  -(telefonica)
+  #
+  ####
+  push: localhost
+  #####
+  pull_request: pit4rom nandflash
+    branches: [ "main" ]
+##########
+  ######
+  workflow_dispatch:
+zit1 ipconfig -telefonicaIp -proxy -U -DeviceIp -WifiUefiRouter -U -DeviceIp
+#####
+jobs: pit4rom //root/kernel/
+####
+  build: zit1 localIp{localhost}
+    #########
+    runs-on: xxxdistro
+####
+    ####
+    steps: rom
+      ###########
+      ####
+      #
+#
+#
+      #### Befehle ###
+#      -  zit1  {Grundbefehl/Kernelebene}
+#      -  pit4  {nandflash}
+ #     -  rom   {+linux basic}
+#
+#
+#
+#
+#
+#####
+###7741###
+#
+::
+print
