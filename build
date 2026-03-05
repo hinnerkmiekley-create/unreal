@@ -1,1 +1,28 @@
+c++ autocompile unrealtournament ai processing
+print
+::
+#####
+##    zit1  {clanguage}
+#      c++
+##     gaming
+#####
+#####
+#      sdk unreal tournament exe
+#####
+#####
+####   zit romnandflash sdk
+##
+#     c plusplus - autocompile-ls
+##### sdk - compile-ls
+##### live - iso
+zit1 {liveiso} pit4 -glib -V rom -glib nandflash -sdk -glib -V rom (unrealtournament.zip) -glib -V nandflash   telnet -glib -V pit4 rom -glib -V unrealtournament.zip pit4 romnandflash
+##
+#
+#####
+#####
+##
+#
+###4417###
+::
+print
 
