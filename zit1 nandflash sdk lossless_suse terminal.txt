@@ -1,0 +1,38 @@
+suse linux nandflash - sdk-ls
+print
+#####
+##
+#   Z.ITT
+#####  suse terminal nandflash-l
+#####  liveflash
+#### script ####
+#####
+#### dependencies ####
+#    -OsX
+##   - SUSE linux terminal KERNEL
+#####
+#####
+##
+#
+::
+print
+zit1 nandrom -glib nandflash -sdk -V nandflash -glib -V telnet 666.6.6.6 -glib -V telnet nandromflash -glib -V sdk.zip   -glib -V telnet -glib -V rom -glib -V [33][1;47]
+telnet start
+
+
+start   {2×break}
+
+
+
+
+print
+::
+#
+#####
+#####
+###44417###
+##
+#
+print
+
+
