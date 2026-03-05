@@ -1,0 +1,106 @@
+#####
+SUSE LINUX SE-ls
+#####
+print
+
+#####
+##
+#
+####    suse linux - firmware upgrade/live-ls
+::
+#####
+:: ####
+#####
+:: ####   ±±±±±±±   ####
+#;::+++++####+++++####+++++####++++?::
+#####suse linuxse terminal 1.2
+#::;_---------_--------_--------[4417]∆::.
+#####
+#::;      SUSE NANDFLASH--
+#; :
+#;:::::. readme.
+#.:::?#
+#::   ZIT1 -cpile -print  ::[34]::##9876## -print -f
+#####
+####   
+##  terminal . .
+[
+  +++++
+        ]
+#;_++++----__++-__-----++++++++----+
+#.;  ####-- . .        #
+#;; -c {clanguage}::
+;   -------##
+#####
+##
+#
+#### zit1 c plus plus ####
+#### .. zit1 -A{pit4; sudoexe; nandflash}[]
+#####
+##
+#
+####   nomsche Formel - suse se linux
+####   4-4-0-1 ∆=∆ 8+5=7
+####  . . . ##{pit4romexe-ls}#[36]#
+#####
+#####  ------------ . .
+##### suse linux Se 1.2 terminal #.
+#  - lossless live KERNEL
+##### NAND flash #.
+#  - I86/x86  romflash
+##### Ai - Game development Test Server ####
+#  - 666.6.6.6 opensource
+#### Resonanztechnik ####
+#  - Erf. Nr.: 1.341 It
+#  - Lapedusa.de :: 0.941
+#####
+#
+[#####. .   .      #
+#.]
+#####
+#
+##
+##
+#
+#####   MrT   ####
+# .141776MRT##1.141k.alipe  #
+# Medizintechnik#.
+#-  MrT Numische Formel √π×0,5×D2÷0,5π
+#-  MrT Rundlaufformel {e100-2.14}
+#.
+#####
+##; ::  [++++++] ##
+#####
+#####
+##.#####....   .#-4-4-0-1-#..   .  ..
+#####
+#####
+::  . .
+#### 666 ####
+#####:[ [Player Tag] = [Kobata]\DDAAEE::#####
+#####
+##..]
+####
+#####
+...,......,.......,.....,....,
+#
+######
+- Mitsubishi Kotatai
+#####
+-
+-
+-
+-
+-
+-
+.
+#############  ..{1.4147}
+####::  ;
+#
+. .  .;
+#####
+###4417### .
+####
+.  ###      4.[3315]   ; ############# ; ::  ; ---::
+#####
+print
